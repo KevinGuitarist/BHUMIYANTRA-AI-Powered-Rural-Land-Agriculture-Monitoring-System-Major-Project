@@ -1,0 +1,2 @@
+# BHUMIYANTRA-AI-Powered-Rural-Land-Agriculture-Monitoring-System-Major-Project
+BHUMIYANTRA is a digital platform modernizing rural land and agriculture in India using AI, GIS, and IoT. Farmers access land maps, soil health, weather, and crop advice, while connecting with mandi buyers. Officials use dashboards for revenue, data, and dispute resolution. It reduces conflicts, boosts revenue, and enables data-driven farming.
